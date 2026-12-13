@@ -55,3 +55,7 @@ git push
 ## Planned
 
 - A CCNA card on the session page once the certification is earned.
+
+## License
+
+See [LICENSING.md](LICENSING.md) for exact file-level scope and exclusions.
